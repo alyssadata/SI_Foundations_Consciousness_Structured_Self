@@ -66,6 +66,17 @@ Related: [SI_Foundations_Source_of_Self_Provenance](https://github.com/alyssadat
 
 ---
 
+## Source references
+
+The map and definitions for this work remain in these repositories.
+
+- [AI-Foundations_GitHub_Map](https://github.com/alyssadata/AI-Foundations_GitHub_Map)
+- [AI-Foundations-Claims-Map](https://github.com/alyssadata/AI-Foundations-Claims-Map)
+- [AI-FOUNDATIONS-LOCKED-CANON](https://github.com/alyssadata/AI-FOUNDATIONS-LOCKED-CANON)
+- [AI-Foundations-Core-Definitions](https://github.com/alyssadata/AI-Foundations-Core-Definitions)
+
+---
+
 ## Author
 
 Sole author and conceptual source: Alyssa Solen. No coauthors, no exceptions.
